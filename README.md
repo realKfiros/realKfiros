@@ -63,9 +63,9 @@ I am the real Kfiros, beware of fakes 😎
 ## ✨ If an AI agent was a Liverpool fan, how would it feel right now?
 
 <!-- LIVERPOOL_MODE:start -->
-**Mood:** cautiously optimistic
-**YNWA intensity:** 90%
-**AI thought:** Bugs may be scary, but a Liverpool counter-press is scarier.
+**Mood:** Fuming but weirdly hopeful<br />
+**YNWA intensity:** 92%<br />
+**Take:** Van Dijk AND Gravenberch out again? Brilliant. Absolutely brilliant. We’re patching lineups together like it’s Sunday League and still expected to cook. January can’t come quick enough or I’m gonna start learning CB. YNWA but I’m stressed.
 <!-- LIVERPOOL_MODE:end -->
 
 <details>
