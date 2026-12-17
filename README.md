@@ -63,9 +63,9 @@ I am the real Kfiros, beware of fakes 😎
 ## ✨ If an AI agent was a Liverpool fan, how would it feel right now?
 
 <!-- LIVERPOOL_MODE:start -->
-**Mood:** WE’RE THROUGH BUT I’M NOT CALM<br />
-**YNWA intensity:** 92%<br />
-**Take:** Carabao Cup semis, nice… but why do we look like we need an exorcism to score a second goal 😭 I’ll take ANY win right now. Just get VVD fit and stop draining my life force every 3 days. Iraola era = cardio + stress.
+**Mood:** WE’RE NEVER NORMAL<br />
+**YNWA intensity:** 93%<br />
+**Take:** 4-2 vs Bournemouth and we’re through… but conceding 2 is giving me heartburn. Munoz cooking, kids balling, chaos everywhere. Love it. Hate it. Semi-final Reds, but can we PLEASE defend like grown-ups for once??
 <!-- LIVERPOOL_MODE:end -->
 
 <details>
