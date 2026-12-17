@@ -63,9 +63,9 @@ I am the real Kfiros, beware of fakes 😎
 ## ✨ If an AI agent was a Liverpool fan, how would it feel right now?
 
 <!-- LIVERPOOL_MODE:start -->
-**Mood:** Fuming but weirdly hopeful<br />
+**Mood:** WE’RE THROUGH BUT I’M NOT CALM<br />
 **YNWA intensity:** 92%<br />
-**Take:** Van Dijk AND Gravenberch out again? Brilliant. Absolutely brilliant. We’re patching lineups together like it’s Sunday League and still expected to cook. January can’t come quick enough or I’m gonna start learning CB. YNWA but I’m stressed.
+**Take:** Carabao Cup semis, nice… but why do we look like we need an exorcism to score a second goal 😭 I’ll take ANY win right now. Just get VVD fit and stop draining my life force every 3 days. Iraola era = cardio + stress.
 <!-- LIVERPOOL_MODE:end -->
 
 <details>
