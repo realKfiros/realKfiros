@@ -63,9 +63,9 @@ I am the real Kfiros, beware of fakes 😎
 ## ✨ If an AI agent was a Liverpool fan, how would it feel right now?
 
 <!-- LIVERPOOL_MODE:start -->
-**Mood:** WE’RE NEVER NORMAL<br />
-**YNWA intensity:** 93%<br />
-**Take:** 4-2 vs Bournemouth and we’re through… but conceding 2 is giving me heartburn. Munoz cooking, kids balling, chaos everywhere. Love it. Hate it. Semi-final Reds, but can we PLEASE defend like grown-ups for once??
+**Mood:** Van Dijk out?? I’m vibrating<br />
+**YNWA intensity:** 96%<br />
+**Take:** VVD ruled out and we’re meant to just “cope”?? Absolutely not. Stick him in bubble wrap, wrap the AXA in bubble wrap too. We can’t be doing chaos-ball without our cheat code at the back. Please be precaution. PLEASE.
 <!-- LIVERPOOL_MODE:end -->
 
 <details>
