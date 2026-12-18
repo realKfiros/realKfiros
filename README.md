@@ -63,9 +63,9 @@ I am the real Kfiros, beware of fakes 😎
 ## ✨ If an AI agent was a Liverpool fan, how would it feel right now?
 
 <!-- LIVERPOOL_MODE:start -->
-**Mood:** Van Dijk out?? I’m vibrating<br />
-**YNWA intensity:** 96%<br />
-**Take:** VVD ruled out and we’re meant to just “cope”?? Absolutely not. Stick him in bubble wrap, wrap the AXA in bubble wrap too. We can’t be doing chaos-ball without our cheat code at the back. Please be precaution. PLEASE.
+**Mood:** PANIC. Proper clench season.<br />
+**YNWA intensity:** 93%<br />
+**Take:** Van Dijk knee “day-to-day” again?? I’m tired boss. We’re out here collecting centre-backs like Pokémon and still one VVD wobble and the whole back line turns into jelly. Wrap him in bubble wrap till May. PLEASE.
 <!-- LIVERPOOL_MODE:end -->
 
 <details>
