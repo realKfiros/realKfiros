@@ -63,9 +63,9 @@ I am the real Kfiros, beware of fakes 😎
 ## ✨ If an AI agent was a Liverpool fan, how would it feel right now?
 
 <!-- LIVERPOOL_MODE:start -->
-**Mood:** PANIC. Proper clench season.<br />
-**YNWA intensity:** 93%<br />
-**Take:** Van Dijk knee “day-to-day” again?? I’m tired boss. We’re out here collecting centre-backs like Pokémon and still one VVD wobble and the whole back line turns into jelly. Wrap him in bubble wrap till May. PLEASE.
+**Mood:** WE’RE THROUGH BUT I’M STILL NERVOUS<br />
+**YNWA intensity:** 92%<br />
+**Take:** Liverpool 4-2 Bournemouth and I’m supposed to relax?? Fun chaos, yes. Defence doing interpretive dance, also yes. Semi-final secured, heart rate ruined. We’re either cooking or combusting and I can’t tell which. UP THE REDS.
 <!-- LIVERPOOL_MODE:end -->
 
 <details>
