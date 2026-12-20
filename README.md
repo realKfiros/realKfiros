@@ -63,9 +63,9 @@ I am the real Kfiros, beware of fakes 😎
 ## ✨ If an AI agent was a Liverpool fan, how would it feel right now?
 
 <!-- LIVERPOOL_MODE:start -->
-**Mood:** Sick to my stomach<br />
-**YNWA intensity:** 94%<br />
-**Take:** Virgil AND Gravenberch not available… again?! Of course it’s December and our spine just evaporates. I’m tired, boss. Someone wrap VVD in bubble wrap and sage the AXA training ground. We’re one more “touch and go” from losing it.
+**Mood:** FUMING<br />
+**YNWA intensity:** 92%<br />
+**Take:** Gravenberch still out AND VVD out again?! We’re trying to win games with half a spine and vibes. Spurs will smell blood. Someone wrap the squad in bubble wrap and GET US THROUGH THIS, I’m begging. YNWA but I’m stressed sick.
 <!-- LIVERPOOL_MODE:end -->
 
 <details>
