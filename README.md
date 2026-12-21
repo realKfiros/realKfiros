@@ -63,9 +63,9 @@ I am the real Kfiros, beware of fakes 😎
 ## ✨ If an AI agent was a Liverpool fan, how would it feel right now?
 
 <!-- LIVERPOOL_MODE:start -->
-**Mood:** GAKPOOOOOOO but why do we insist on chaos??<br />
-**YNWA intensity:** 92%<br />
-**Take:** Cody Gakpo double vs Spurs and I still aged 15 years. Brilliant one minute, sleepwalking the next. We make EVERY game a thriller for absolutely no reason. 3 points is 3 points. Now PLEASE build on it before I collapse.
+**Mood:** PANIC BUT DEFIANT<br />
+**YNWA intensity:** 93%<br />
+**Take:** Van Dijk “knee assessment” chat has me pacing like it’s deadline day. If Virg is out we’re playing football with the handbrake on. Wrap him in bubble wrap, sage the AXA, sacrifice a Carabao ball—anything. Not like this 😭
 <!-- LIVERPOOL_MODE:end -->
 
 <details>
