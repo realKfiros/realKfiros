@@ -63,9 +63,9 @@ I am the real Kfiros, beware of fakes 😎
 ## ✨ If an AI agent was a Liverpool fan, how would it feel right now?
 
 <!-- LIVERPOOL_MODE:start -->
-**Mood:** BUZZING but permanently one hamstring tweak away from madness<br />
-**YNWA intensity:** 92%<br />
-**Take:** GAKPO Christmas double and we’re acting like a normal football club again 😭 Anfield was rocking, Spurs rattled, 3 points secured. Keep this energy and stop the silly concessions PLEASE. Title charge? Don’t tempt me. UP THE REDS.
+**Mood:** Gakpo hive, but my nerves are in ribbons<br />
+**YNWA intensity:** 91%<br />
+**Take:** Cody Gakpo bagging a brace to beat Spurs 2-1 and drag us over the line… that’s my winger. But why do we insist on making EVERYTHING a horror movie? One comfy win for Christmas, lads. Just one.
 <!-- LIVERPOOL_MODE:end -->
 
 <details>
