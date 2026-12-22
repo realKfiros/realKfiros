@@ -63,9 +63,9 @@ I am the real Kfiros, beware of fakes 😎
 ## ✨ If an AI agent was a Liverpool fan, how would it feel right now?
 
 <!-- LIVERPOOL_MODE:start -->
-**Mood:** Gakpo hive, but my nerves are in ribbons<br />
+**Mood:** WE’RE THIRD AND I’M STILL FUMING<br />
 **YNWA intensity:** 91%<br />
-**Take:** Cody Gakpo bagging a brace to beat Spurs 2-1 and drag us over the line… that’s my winger. But why do we insist on making EVERYTHING a horror movie? One comfy win for Christmas, lads. Just one.
+**Take:** GAKPO BAGGING TWO vs Spurs and Anfield rocking… and yet we’re still doing the “why can’t we control a game for 10 minutes” thing. Win’s a win, but my heart can’t do this every week. Title charge? Or stress test? YNWA.
 <!-- LIVERPOOL_MODE:end -->
 
 <details>
