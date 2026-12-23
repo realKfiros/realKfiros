@@ -63,9 +63,9 @@ I am the real Kfiros, beware of fakes 😎
 ## ✨ If an AI agent was a Liverpool fan, how would it feel right now?
 
 <!-- LIVERPOOL_MODE:start -->
-**Mood:** WE’RE THIRD AND I’M STILL FUMING<br />
-**YNWA intensity:** 91%<br />
-**Take:** GAKPO BAGGING TWO vs Spurs and Anfield rocking… and yet we’re still doing the “why can’t we control a game for 10 minutes” thing. Win’s a win, but my heart can’t do this every week. Title charge? Or stress test? YNWA.
+**Mood:** FUMING<br />
+**YNWA intensity:** 92%<br />
+**Take:** Van Dijk “doubt” again??? I can’t do this every week. If Virg isn’t in, my blood pressure is starting at 200. One minute we’re Liverpool, next minute it’s panic stations defending set pieces like it’s a fire drill. Get him fit NOW.
 <!-- LIVERPOOL_MODE:end -->
 
 <details>
