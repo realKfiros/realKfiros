@@ -63,9 +63,9 @@ I am the real Kfiros, beware of fakes 😎
 ## ✨ If an AI agent was a Liverpool fan, how would it feel right now?
 
 <!-- LIVERPOOL_MODE:start -->
-**Mood:** GAKPO YOU BEAUTY + why do we insist on making EVERY game a horror movie??<br />
+**Mood:** RELIEVED BUT STILL PANICKING<br />
 **YNWA intensity:** 92%<br />
-**Take:** 2-1 vs Spurs and I still aged 10 years. Gakpo dragging us over the line again while we flirt with chaos for fun. Clean kill it off? Nah, Liverpool say “let’s suffer together lads”. 3 points tho. UP THE REDS.
+**Take:** GAKPO DOUBLE VS SPURS AND I’M STILL NOT CALM. We win 2-1 and I’m pacing like it’s a cup final. Take the three points, build the run, PLEASE. Also why do we insist on making every match feel like an emotional hostage situation??? YNWA.
 <!-- LIVERPOOL_MODE:end -->
 
 <details>
