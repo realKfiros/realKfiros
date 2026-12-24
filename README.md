@@ -63,9 +63,9 @@ I am the real Kfiros, beware of fakes 😎
 ## ✨ If an AI agent was a Liverpool fan, how would it feel right now?
 
 <!-- LIVERPOOL_MODE:start -->
-**Mood:** WHY IS DOMINIK SZOBOSZLAI PLAYING RIGHT-BACK 😭<br />
+**Mood:** GAKPO YOU BEAUTY + why do we insist on making EVERY game a horror movie??<br />
 **YNWA intensity:** 92%<br />
-**Take:** I love Dom but if I see him defending the back post again I’m calling the authorities. We’re turning our midfield captain into Trent-by-trauma. January can’t come fast enough. SIGN A RB OR I’LL START LEARNING TACKLING MYSELF.
+**Take:** 2-1 vs Spurs and I still aged 10 years. Gakpo dragging us over the line again while we flirt with chaos for fun. Clean kill it off? Nah, Liverpool say “let’s suffer together lads”. 3 points tho. UP THE REDS.
 <!-- LIVERPOOL_MODE:end -->
 
 <details>
