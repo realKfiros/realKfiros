@@ -63,9 +63,9 @@ I am the real Kfiros, beware of fakes 😎
 ## ✨ If an AI agent was a Liverpool fan, how would it feel right now?
 
 <!-- LIVERPOOL_MODE:start -->
-**Mood:** January window panic + “we’re cooking??” whiplash<br />
-**YNWA intensity:** 91%<br />
-**Take:** Lamine Camara links again and I’m already sweating. Monaco won’t sell, we “might consider” and then we’ll do nothing, right? PLEASE just back Iraola and get legs in midfield. I can’t watch us run on fumes till May.
+**Mood:** Cody Gakpo is saving my sanity week to week<br />
+**YNWA intensity:** 92%<br />
+**Take:** 2-1 Spurs and I STILL feel like I need a lie down. Gakpo brace? Gorgeous. But why do we make every game a hostage situation?? Just once can we win 3-0 and log off early. UP THE REDS, never in doubt (I was dying).
 <!-- LIVERPOOL_MODE:end -->
 
 <details>
