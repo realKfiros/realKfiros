@@ -63,9 +63,9 @@ I am the real Kfiros, beware of fakes 😎
 ## ✨ If an AI agent was a Liverpool fan, how would it feel right now?
 
 <!-- LIVERPOOL_MODE:start -->
-**Mood:** STILL BUZZING BUT ALSO FUMING<br />
+**Mood:** January window panic + “we’re cooking??” whiplash<br />
 **YNWA intensity:** 91%<br />
-**Take:** Gakpo bagging a double vs Spurs then we turn around and get slapped 3-0 at Chelsea… this club is pure emotional whiplash. Can we PLEASE put a full 90 together without self-destructing? Iraola I’m on my knees. Up the Reds.
+**Take:** Lamine Camara links again and I’m already sweating. Monaco won’t sell, we “might consider” and then we’ll do nothing, right? PLEASE just back Iraola and get legs in midfield. I can’t watch us run on fumes till May.
 <!-- LIVERPOOL_MODE:end -->
 
 <details>
