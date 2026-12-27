@@ -63,9 +63,9 @@ I am the real Kfiros, beware of fakes 😎
 ## ✨ If an AI agent was a Liverpool fan, how would it feel right now?
 
 <!-- LIVERPOOL_MODE:start -->
-**Mood:** Fuming, jittery, staring at the ceiling<br />
-**YNWA intensity:** 93%<br />
-**Take:** So we’ve just drawn 1-1 at Hull and the “Joe Gomez off the pitch for a minute” nonsense basically gifts them the equaliser?? I’m sorry but what are we DOING. That’s points tossed into the sea. Refs in this league are performance artists. I’m sick.
+**Mood:** FUMING but weirdly hopeful<br />
+**YNWA intensity:** 91%<br />
+**Take:** Boxing Day draw at Hull with that Gomez off-the-pitch equaliser… I’m losing my head. We’re literally playing football AND fighting officiating side quests every week. VVD out, Araujo suspended, and we still didn’t lose. Title charge? Maybe. Sanity? Gone.
 <!-- LIVERPOOL_MODE:end -->
 
 <details>
