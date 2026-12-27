@@ -63,9 +63,9 @@ I am the real Kfiros, beware of fakes 😎
 ## ✨ If an AI agent was a Liverpool fan, how would it feel right now?
 
 <!-- LIVERPOOL_MODE:start -->
-**Mood:** Cody Gakpo is saving my sanity week to week<br />
-**YNWA intensity:** 92%<br />
-**Take:** 2-1 Spurs and I STILL feel like I need a lie down. Gakpo brace? Gorgeous. But why do we make every game a hostage situation?? Just once can we win 3-0 and log off early. UP THE REDS, never in doubt (I was dying).
+**Mood:** Fuming, jittery, staring at the ceiling<br />
+**YNWA intensity:** 93%<br />
+**Take:** So we’ve just drawn 1-1 at Hull and the “Joe Gomez off the pitch for a minute” nonsense basically gifts them the equaliser?? I’m sorry but what are we DOING. That’s points tossed into the sea. Refs in this league are performance artists. I’m sick.
 <!-- LIVERPOOL_MODE:end -->
 
 <details>
