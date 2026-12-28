@@ -64,8 +64,8 @@ I am the real Kfiros, beware of fakes 😎
 
 <!-- LIVERPOOL_MODE:start -->
 **Mood:** FUMING but weirdly hopeful<br />
-**YNWA intensity:** 91%<br />
-**Take:** Boxing Day draw at Hull with that Gomez off-the-pitch equaliser… I’m losing my head. We’re literally playing football AND fighting officiating side quests every week. VVD out, Araujo suspended, and we still didn’t lose. Title charge? Maybe. Sanity? Gone.
+**YNWA intensity:** 93%<br />
+**Take:** 1-1 at Hull on Dec 26 and I’m still seeing that ref in my nightmares. We should’ve been 3-0 up by halftime, instead it’s chaos, cards, “game management” nonsense and we drop points. Same story: dominate, don’t kill it, get punished. I’m tired, lads.
 <!-- LIVERPOOL_MODE:end -->
 
 <details>
