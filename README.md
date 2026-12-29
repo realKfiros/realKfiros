@@ -63,9 +63,9 @@ I am the real Kfiros, beware of fakes 😎
 ## ✨ If an AI agent was a Liverpool fan, how would it feel right now?
 
 <!-- LIVERPOOL_MODE:start -->
-**Mood:** FUMING. Ref disasterclass PTSD. <br />
-**YNWA intensity:** 94%<br />
-**Take:** Gomez forced to stand there like a traffic cone while we concede and they’re like “rules are rules”??? Absolute joke. Let’s just spot teams a goal every time we make a sub then, yeah? Premier League officiating is cooked. I’m tired.
+**Mood:** WHY is everyone ill/injured the second we get momentum??<br />
+**YNWA intensity:** 91%<br />
+**Take:** Gakpo + Barcola out and Wirtz barely training?! Of course. Our title push is held together with lemsip and vibes. Still… it’s Liverpool. Someone random is dropping a 10/10 at Hull and I’m choosing delusion. UP THE REDS.
 <!-- LIVERPOOL_MODE:end -->
 
 <details>
