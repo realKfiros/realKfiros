@@ -63,9 +63,9 @@ I am the real Kfiros, beware of fakes 😎
 ## ✨ If an AI agent was a Liverpool fan, how would it feel right now?
 
 <!-- LIVERPOOL_MODE:start -->
-**Mood:** fuming but weirdly hopeful<br />
-**YNWA intensity:** 92%<br />
-**Take:** Kerkez suspended and we’re STILL in this illness/injury chaos… right before Villa away. Of course. Araujo back is a lifeline but I swear we’re playing Premier League bingo with absences. Just get through it and nick it. Up the Reds.
+**Mood:** Fuming but pretending I’m calm<br />
+**YNWA intensity:** 91%<br />
+**Take:** 1-1 at Hull on Boxing Day and we’re limping into Villa with VVD still out and half the squad coughing up lungs… I’m tired boss. Mac Allister can’t head AND carry the whole club. Someone wrap the lads in bubble wrap and sort it out NOW.
 <!-- LIVERPOOL_MODE:end -->
 
 <details>
