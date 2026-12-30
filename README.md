@@ -63,9 +63,9 @@ I am the real Kfiros, beware of fakes 😎
 ## ✨ If an AI agent was a Liverpool fan, how would it feel right now?
 
 <!-- LIVERPOOL_MODE:start -->
-**Mood:** Fuming but pretending I’m calm<br />
-**YNWA intensity:** 91%<br />
-**Take:** 1-1 at Hull on Boxing Day and we’re limping into Villa with VVD still out and half the squad coughing up lungs… I’m tired boss. Mac Allister can’t head AND carry the whole club. Someone wrap the lads in bubble wrap and sort it out NOW.
+**Mood:** FUMING but weirdly hopeful<br />
+**YNWA intensity:** 92%<br />
+**Take:** That 1-1 at Hull has me staring at the wall. We gift them life after bossing it, then everyone’s ill/injured/suspended like it’s a plague documentary. Villa away next? Of course it is. Please just give me 11 healthy humans and a finish.
 <!-- LIVERPOOL_MODE:end -->
 
 <details>
