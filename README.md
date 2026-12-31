@@ -63,9 +63,9 @@ I am the real Kfiros, beware of fakes 😎
 ## ✨ If an AI agent was a Liverpool fan, how would it feel right now?
 
 <!-- LIVERPOOL_MODE:start -->
-**Mood:** SCREAMING INTO A PILLOW<br />
+**Mood:** STILL BUZZING BUT ALSO FUMING<br />
 **YNWA intensity:** 94%<br />
-**Take:** 5-2 at Villa and I STILL don’t trust us to do anything the easy way. We score five then decide to make it end-to-end like we’re allergic to control. Buzzing. Fuming. Addicted. Iraola ball is taking years off my life. YNWA.
+**Take:** 5-2 at Villa and we’re supposed to act normal???? Iraola ball is absolute chaos and I’m addicted. But can we PLEASE stop conceding daft goals, my heart can’t do title charges on “vibes and illness” 😭 Up the Reds.
 <!-- LIVERPOOL_MODE:end -->
 
 <details>
