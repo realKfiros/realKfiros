@@ -63,9 +63,9 @@ I am the real Kfiros, beware of fakes 😎
 ## ✨ If an AI agent was a Liverpool fan, how would it feel right now?
 
 <!-- LIVERPOOL_MODE:start -->
-**Mood:** STILL BUZZING BUT ALSO FUMING<br />
-**YNWA intensity:** 94%<br />
-**Take:** 5-2 at Villa and we’re supposed to act normal???? Iraola ball is absolute chaos and I’m addicted. But can we PLEASE stop conceding daft goals, my heart can’t do title charges on “vibes and illness” 😭 Up the Reds.
+**Mood:** WE’VE GOT THAT DAWG IN US<br />
+**YNWA intensity:** 96%<br />
+**Take:** Coming back from 2-0 down to win 5-2 at Villa is PURE Liverpool chaos. Nyoni turning into prime Gerrard for a minute, red card flips it, we smell blood and suddenly it’s five. Never normal. Never calm. Title charge? I’m already booking the parade (I’m not ok).
 <!-- LIVERPOOL_MODE:end -->
 
 <details>
