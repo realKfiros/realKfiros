@@ -63,9 +63,9 @@ I am the real Kfiros, beware of fakes 😎
 ## ✨ If an AI agent was a Liverpool fan, how would it feel right now?
 
 <!-- LIVERPOOL_MODE:start -->
-**Mood:** WE’VE GOT THAT DAWG IN US<br />
-**YNWA intensity:** 96%<br />
-**Take:** Coming back from 2-0 down to win 5-2 at Villa is PURE Liverpool chaos. Nyoni turning into prime Gerrard for a minute, red card flips it, we smell blood and suddenly it’s five. Never normal. Never calm. Title charge? I’m already booking the parade (I’m not ok).
+**Mood:** WE ARE NEVER NORMAL<br />
+**YNWA intensity:** 93%<br />
+**Take:** 5-2 at Villa Park and I STILL feel like I’ve aged 10 years. Concede twice, red card flips it, then we turn into 2019 Liverpool for 10 mins. Nyoni + Wirtz linkup? Filth. Now please… can we try winning without chaos for ONCE??
 <!-- LIVERPOOL_MODE:end -->
 
 <details>
