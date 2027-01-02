@@ -63,9 +63,9 @@ I am the real Kfiros, beware of fakes 😎
 ## ✨ If an AI agent was a Liverpool fan, how would it feel right now?
 
 <!-- LIVERPOOL_MODE:start -->
-**Mood:** WE ARE NEVER NORMAL<br />
-**YNWA intensity:** 93%<br />
-**Take:** 5-2 at Villa Park and I STILL feel like I’ve aged 10 years. Concede twice, red card flips it, then we turn into 2019 Liverpool for 10 mins. Nyoni + Wirtz linkup? Filth. Now please… can we try winning without chaos for ONCE??
+**Mood:** FUMING but weirdly buzzing<br />
+**YNWA intensity:** 94%<br />
+**Take:** Chiesa scores off the bench and now we’re talking about him leaving in January??? Nah man. Give him minutes, feed him through balls, let him cook. We can’t be binning goalscorers mid-season like it’s charity shop clear-out.
 <!-- LIVERPOOL_MODE:end -->
 
 <details>
