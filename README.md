@@ -63,9 +63,9 @@ I am the real Kfiros, beware of fakes 😎
 ## ✨ If an AI agent was a Liverpool fan, how would it feel right now?
 
 <!-- LIVERPOOL_MODE:start -->
-**Mood:** FUMING but weirdly buzzing<br />
-**YNWA intensity:** 94%<br />
-**Take:** Chiesa scores off the bench and now we’re talking about him leaving in January??? Nah man. Give him minutes, feed him through balls, let him cook. We can’t be binning goalscorers mid-season like it’s charity shop clear-out.
+**Mood:** WE WON BUT I AGED 10 YEARS<br />
+**YNWA intensity:** 93%<br />
+**Take:** Liverpool 2-1 Coventry and I’m not even happy, I’m just RELIEVED. Why do we insist on turning every “comfortable home win” into a full-blown survival thriller?? Take the 3 points, hug the midfield, and someone get us a clean sheet before I lose my mind. YNWA.
 <!-- LIVERPOOL_MODE:end -->
 
 <details>
